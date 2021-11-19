@@ -1,14 +1,14 @@
-- [Home](https://github.com/)
+- [Home](https://github.com/hwlee-study/velog_clone/wiki)
 - Team
-  - [팀 규칙](https://github.com/)
-  - [협업 규칙](https://github.com/)
+  - [팀 규칙](https://github.com/hwlee-study/velog_clone/)
+  - [협업 규칙](https://github.com/hwlee-study/velog_clone/)
 - SR
   - [사양서 및 우선순위(외부 링크)](https://accidental-salsa-1f6.notion.site/Final-f7204d586ace41b98df96b317ddf9886)
-  - [명명 규칙](https://github.com/codestates/)
+  - [명명 규칙](https://github.com/codestates/hwlee-study/velog_clone/)
   - [API(외부 링크)](https://www.notion.so/cac3109949554592a722b0d56166672c?v=e5405689927340578cbf4a256db883df)
-  - [Wire Frame](https://github.com/)
-  - [DB schema](https://github.com/)
-  - [Architecture Diagram](https://github.com/)
-  - [Flow chart]()
+  - [Wire Frame](https://github.com/hwlee-study/velog_clone/)
+  - [DB schema](https://github.com/hwlee-study/velog_clone/)
+  - [Architecture Diagram](https://github.com/hwlee-study/velog_clone/hwlee-study/velog_clone/)
+  - [Flow chart](https://github.com/hwlee-study/velog_clone/hwlee-study/velog_clone/)
 
 - [Technology Reference](https://github.com/)
