@@ -1,0 +1,14 @@
+- [Home](https://github.com/)
+- Team
+  - [팀 규칙](https://github.com/)
+  - [협업 규칙](https://github.com/)
+- SR
+  - [사양서 및 우선순위(외부 링크)](https://accidental-salsa-1f6.notion.site/Final-f7204d586ace41b98df96b317ddf9886)
+  - [명명 규칙](https://github.com/codestates/)
+  - [API(외부 링크)](https://www.notion.so/cac3109949554592a722b0d56166672c?v=e5405689927340578cbf4a256db883df)
+  - [Wire Frame](https://github.com/)
+  - [DB schema](https://github.com/)
+  - [Architecture Diagram](https://github.com/)
+  - [Flow chart]()
+
+- [Technology Reference](https://github.com/)
